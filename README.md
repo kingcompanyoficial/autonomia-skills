@@ -38,6 +38,10 @@ Mais opções: [CATALOGO.md](CATALOGO.md).
 
 ## Como instalar
 
+**Jeito mais fácil:** peça para a sua IA instalar, com o [prompt pronto](PROMPT-DE-INSTALACAO.md).
+
+**Na mão:**
+
 1. Clique em **Code** e depois em **Download ZIP**. Extraia.
 2. Escolha a pasta que tem o `SKILL.md` **diretamente** dentro. Pastas como `metodo/superpowers` ou `metodo/pocock` são só agrupadoras: copie cada subpasta de skill, não a agrupadora.
 3. **Claude Code:** copie essa pasta para `~/.claude/skills/` (no Windows, `C:\Users\SEU-USUARIO\.claude\skills\`). Se a pasta `skills` não existir, crie. Abra uma conversa nova.
