@@ -1,6 +1,6 @@
 ---
 name: releitura-da-conversa
-description: "Relê conversas e anotações gastando pouco token e acha o que ficou para trás: pedido que não virou tarefa, tarefa parada, tarefa dada como feita sem prova e pedido repetido. Use quando o usuário disser 'você esqueceu', 'eu já tinha pedido', 'o que ficou para trás' ou 'relê a conversa', e em revisões diárias ou semanais."
+description: "Releia com poucos tokens para achar pedidos perdidos, parados, repetidos ou sem prova. Use em revisões diárias/semanais, ao pedirem releitura ou em perguntas sobre pedidos anteriores ou pendências."
 ---
 
 # Releitura da conversa

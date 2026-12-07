@@ -58,4 +58,4 @@ Superpowers e Matt Pocock também podem ser instalados como plugin pelo reposit�
 
 ## Licenças
 
-Cada skill de outro autor está sem alteração, com a origem em `ORIGEM.md` e a licença do autor. O arquivo [LICENSE](LICENSE) vale só para o material marcado como KING COMPANY.
+As skills de terceiros mantêm a origem em `ORIGEM.md` e as licenças originais. Nesta versão, algumas descrições foram encurtadas para o limite de 200 caracteres do app do Claude. O arquivo [LICENSE](LICENSE) vale só para o material marcado como KING COMPANY.

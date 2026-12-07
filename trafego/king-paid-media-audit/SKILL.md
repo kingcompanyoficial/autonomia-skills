@@ -1,6 +1,6 @@
 ---
 name: king-paid-media-audit
-description: Auditar Meta Ads e Google Ads com foco em vendas, CAC, margem e lucro líquido. Usar quando a solicitação envolver campanhas, conjuntos, anúncios, criativos, palavras-chave, orçamento, rastreamento, funil, leads, WhatsApp, CRM, CPL, CPA, ROAS, CAC, LTV, otimização ou plano de tráfego pago.
+description: "Audite Meta/Google Ads por vendas, margem e lucro líquido. Campanhas, conjuntos, criativos, verba, keywords, rastreio, funil, leads, WhatsApp/CRM, CPL/CPA/ROAS/CAC/LTV, otimização e plano de tráfego."
 ---
 
 # KING Paid Media Audit

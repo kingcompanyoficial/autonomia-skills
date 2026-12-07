@@ -1,6 +1,6 @@
 ---
 name: economia-de-tokens-king
-description: "Economia de tokens sem perder qualidade. Use antes de começar uma tarefa grande, antes de abrir subagentes, ao ligar plugin, conexão ou rotina, ao escolher modelo e esforço, e quando o usuário falar de limite, cota, custo ou 'está gastando muito'."
+description: "Poupe tokens sem perder qualidade. Use antes de tarefa grande ou de abrir subagentes, ao escolher modelo e esforço, ligar plugin, conexão ou rotina, ou tratar de custo, cota ou limite."
 ---
 
 # Economia de tokens

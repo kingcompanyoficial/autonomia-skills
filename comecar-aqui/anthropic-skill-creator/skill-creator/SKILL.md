@@ -1,9 +1,11 @@
 ---
 name: skill-creator
-description: Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.
+description: "Use to create or improve an agent skill, run evaluations, benchmark its performance and variability, or tune its description so it triggers on the right requests."
 ---
 
 # Skill Creator
+
+**Modification notice:** AutonomIA shortened the description in this file for the Claude app's 200-character limit (2026-12-07).
 
 A skill for creating new skills and iteratively improving them.
 

@@ -1,6 +1,6 @@
 ---
 name: nenhum-pedido-fica-de-lado
-description: "Garante que nenhum pedido se perde quando o usuário manda várias coisas na mesma mensagem, um texto longo ou um áudio, ou muda de assunto no meio de uma tarefa. Separa em pedidos reais, anota antes de trabalhar, diz o que virou tarefa e lembra as pendências. Use também quando o usuário perguntar 'o que ficou pendente', 'eu já tinha pedido', 'você esqueceu' ou 'onde paramos'."
+description: "Use em pedidos múltiplos, texto longo, áudio ou mudança de assunto. Separe e registre tarefas e pendências. Use também em perguntas diretas sobre pedidos anteriores, esquecidos ou pendentes."
 ---
 
 # Nenhum pedido fica de lado

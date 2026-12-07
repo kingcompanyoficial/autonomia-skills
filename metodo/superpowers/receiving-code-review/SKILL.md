@@ -1,6 +1,6 @@
 ---
 name: receiving-code-review
-description: Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation
+description: "Use before acting on code review feedback, especially if a suggestion is unclear or technically doubtful. Verify it against the code and evidence before implementing."
 ---
 
 # Code Review Reception

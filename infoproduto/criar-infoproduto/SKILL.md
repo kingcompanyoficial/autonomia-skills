@@ -1,6 +1,6 @@
 ---
 name: criar-infoproduto
-description: "Guia um iniciante da ideia ao primeiro infoproduto vendável: e-book, mini curso, planilha, modelo pronto, aula ao vivo ou comunidade. Use quando o usuário quiser criar produto digital, curso, e-book, material para vender, ou disser que não sabe o que vender ou por onde começar."
+description: "Use quando um iniciante quiser criar ou vender um produto digital ou não souber por onde começar. Vá da ideia à oferta de e-book, curso, planilha, modelo, aula ou comunidade."
 ---
 
 # Criar o primeiro infoproduto

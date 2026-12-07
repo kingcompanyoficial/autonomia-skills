@@ -1,6 +1,6 @@
 ---
 name: blindagem-king
-description: "10 portões de segurança. Ao criar, alterar, revisar ou publicar app/site/SaaS com login, pagamento, banco, webhook, API ou dado de cliente; sempre com dinheiro, Open Finance, WhatsApp ou dado pessoal; auditoria de segurança, 'está seguro?', vazamento de chave, permissão de banco, ataque."
+description: "Use ao criar, mudar, revisar ou publicar app/site/SaaS com login, BD, API ou webhook. Sempre: dinheiro, Open Finance, WhatsApp ou dados pessoais/de cliente. Auditoria, vazamento, permissão ou ataque."
 ---
 
 # KING · Blindagem de aplicação

@@ -1,6 +1,6 @@
 ---
 name: verification-before-completion
-description: Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always
+description: "Use before claiming work is complete, fixed or passing, or before a commit or PR. Run the verification commands and check their output before making the claim."
 ---
 
 # Verification Before Completion

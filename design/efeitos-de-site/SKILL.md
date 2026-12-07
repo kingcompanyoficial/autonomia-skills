@@ -1,6 +1,6 @@
 ---
 name: efeitos-de-site
-description: "Dez efeitos de site que fogem da cara de IA, pedidos pelo nome: revelação líquida pelo cursor, voo 3D pela página, objetos com física, partículas que se desfazem, cartões elásticos no scroll, produto que gira, túnel de velocidade, abertura por máscara, carrossel em cilindro e cursores montando a página. Use quando o usuário quiser animação, efeito, hero diferente, site com impacto ou citar um desses efeitos."
+description: "Use quando pedirem animação, efeito, hero diferente ou site com impacto. Inclui revelação líquida, voo 3D, física, partículas, cartões elásticos, giro, túnel, máscara, carrossel cilíndrico e cursores."
 ---
 
 # Efeitos de site com nome
